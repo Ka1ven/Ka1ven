@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" width="100%" alt="Kevin Marín (Ka1ven), Backend engineer, CEO @ Glaced Club" />
+<img src="banner.png" width="100%" alt="Kevin Arévalo (Ka1ven), Backend engineer, CEO @ Glaced Club" />
 
 <br><br>
 
