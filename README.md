@@ -1,27 +1,29 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:1E3A5F,100:7DD3FC&height=200&section=header&text=Kevin%20Mar%C3%ADn&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=a.k.a.%20Kaiven&descSize=18&descAlignY=58" alt="Kevin Marín, a.k.a. Kaiven" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:166FB8,100:4BA8E8&height=210&section=header&text=Kevin%20Mar%C3%ADn&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=K%20A%20I%20V%20E%20N&descSize=16&descAlignY=58" alt="Kevin Marín, a.k.a. Kaiven" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=600&lines=Backend+engineer;CEO+%40+GlacedClub;I+turn+messy+ideas+into+solid+systems" alt="Backend engineer, CEO @ GlacedClub" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=900&color=2B8FD9&center=true&vCenter=true&width=600&lines=Backend+engineer;CEO+%40+GlacedClub;I+turn+messy+ideas+into+solid+systems" alt="Backend engineer, CEO @ GlacedClub" />
 
-</div>
+<br><br>
+
+<table>
+  <tr>
+    <td align="center" width="260">
+      <h3>✦ Build</h3>
+      Backend systems designed to stay fast and reliable.
+    </td>
+    <td align="center" width="260">
+      <h3>✦ Automate</h3>
+      Less manual work, more time for what matters.
+    </td>
+    <td align="center" width="260">
+      <h3>✦ Lead</h3>
+      Running <a href="https://github.com/GlacedClub">GlacedClub</a>, software and digital marketing.
+    </td>
+  </tr>
+</table>
 
 <br>
-
-```java
-record Developer(String name, String role, String company, String focus) {}
-
-var me = new Developer(
-    "Kevin Marín",
-    "CEO & Backend Engineer",
-    "GlacedClub",
-    "Turning messy ideas into solid systems"
-);
-```
-
-<br>
-
-<div align="center">
 
 ### Stack
 
@@ -37,14 +39,14 @@ var me = new Developer(
 
 Business inquiries are welcome.
 
-<img src="https://img.shields.io/badge/Discord-TUO__USERNAME-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: TUO_USERNAME" />
+<img src="https://img.shields.io/badge/Discord-TUO__USERNAME-166FB8?style=for-the-badge&logo=discord&logoColor=white&labelColor=166FB8" alt="Discord: TUO_USERNAME" />
 <a href="https://discord.gg/TUO_INVITO">
-  <img src="https://img.shields.io/badge/GlacedClub-Join_the_server-7DD3FC?style=for-the-badge&logo=discord&logoColor=0B1220&labelColor=7DD3FC" alt="Join the GlacedClub Discord" />
+  <img src="https://img.shields.io/badge/GlacedClub-Join_the_server-4BA8E8?style=for-the-badge&logo=discord&logoColor=white&labelColor=4BA8E8" alt="Join the GlacedClub Discord" />
 </a>
 <a href="https://github.com/GlacedClub">
-  <img src="https://img.shields.io/badge/GitHub-GlacedClub-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="GlacedClub on GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-GlacedClub-166FB8?style=for-the-badge&logo=github&logoColor=white&labelColor=166FB8" alt="GlacedClub on GitHub" />
 </a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:1E3A5F,100:7DD3FC&height=100&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:166FB8,100:4BA8E8&height=110&section=footer" alt="" />
 
 </div>
